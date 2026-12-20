@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Micronegocios Guatemala — 30 oportunidades con menos de Q5,000</title>
+<style>
+:root{--bg:#F6F4EE;--ink:#14211D;--mut:#52615B;--acc:#0F766E;--acc-d:#115E59;--gold:#D97706;--card:#FFFFFF;--bdr:#E2DFD6;--sold:#991B1B;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;}
+header{background:linear-gradient(135deg,#0D1B17 0%,#134E4A 100%);color:#fff;padding:54px 20px 44px;}
+.wrap{max-width:1240px;margin:0 auto;}
+.kicker{display:inline-block;background:rgba(245,158,11,.2);border:1px solid rgba(251,191,36,.45);color:#FDE68A;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:6px 14px;border-radius:99px;margin-bottom:16px;}
+header h1{font-size:clamp(30px,4.5vw,48px);line-height:1.1;margin-bottom:14px;letter-spacing:-.02em;}
+header p.lead{color:#CCFBF1;max-width:780px;font-size:17px;margin-bottom:26px;}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr);}}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px 18px;}
+.stat span{display:block;font-size:12px;color:#99F6E4;text-transform:uppercase;letter-spacing:.05em;}
+.stat strong{font-size:24px;display:block;margin-top:4px;}
+.controls{background:#fff;border-bottom:1px solid var(--bdr);position:sticky;top:0;z-index:20;padding:14px 20px;box-shadow:0 6px 20px rgba(0,0,0,.04);}
+.ctrl-grid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1.6fr 1fr 1fr auto;gap:10px;align-items:center;}
+@media(max-width:860px){.ctrl-grid{grid-template-columns:1fr 1fr;}}
+input,select{width:100%;padding:11px 14px;border:1px solid var(--bdr);border-radius:10px;font-size:14px;background:#FAF9F6;color:var(--ink);}
+.count-pill{font-size:13px;font-weight:700;color:var(--acc);background:#CCFBF1;padding:10px 14px;border-radius:10px;white-space:nowrap;text-align:center;}
+main{max-width:1240px;margin:28px auto 60px;padding:0 20px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:22px;}
+@media(max-width:420px){.grid{grid-template-columns:1fr;}}
+.card{background:var(--card);border:1px solid var(--bdr);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s;}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(20,33,29,.09);}
+.card.is-sold{opacity:.78;}
+.card-media{position:relative;aspect-ratio:4/3;overflow:hidden;background:#E5E7EB;}
+.card-media img{width:100%;height:100%;object-fit:cover;display:block;}
+.pill-cat{position:absolute;top:12px;left:12px;background:rgba(13,27,23,.84);color:#fff;font-size:11px;font-weight:700;padding:5px 10px;border-radius:99px;backdrop-filter:blur(4px);}
+.pill-inv{position:absolute;bottom:12px;right:12px;background:#D97706;color:#fff;font-size:12px;font-weight:800;padding:5px 11px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.22);}
+.card-body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1;}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;}
+.ficha-id{font-size:12px;font-weight:800;color:var(--acc);text-transform:uppercase;letter-spacing:.05em;}
+.status-badge{font-size:11px;font-weight:800;padding:4px 10px;border-radius:99px;background:#ECFDF5;color:#065F46;border:1px solid #A7F3D0;}
+.status-badge.sold{background:#FEF2F2;color:var(--sold);border-color:#FECACA;}
+h3{font-size:19px;line-height:1.25;}
+.obs,.hyp,.zone{font-size:13.5px;color:var(--mut);}
+.obs strong,.hyp strong,.zone strong{color:var(--ink);}
+.metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;background:#F7F9F8;border:1px solid #E2EBE7;border-radius:12px;padding:12px;margin-top:auto;}
+.metrics span{display:block;font-size:11px;color:var(--mut);}
+.metrics strong{display:block;font-size:15px;color:var(--ink);}
+.metrics small{display:block;font-size:11px;color:var(--acc);}
+.card-actions{display:grid;grid-template-columns:1.35fr 1fr;gap:8px;margin-top:6px;}
+.buy-plan-btn{background:var(--acc);color:#fff;border:none;padding:11px 12px;border-radius:10px;font-weight:700;font-size:13px;cursor:pointer;transition:background .15s;}
+.buy-plan-btn:hover:not(:disabled){background:var(--acc-d);}
+.buy-plan-btn:disabled{background:#9CA3AF;cursor:not-allowed;}
+.buy-plan-btn.sold-btn{background:#FEE2E2;color:var(--sold);border:1px solid #FECACA;}
+.web-link{display:flex;align-items:center;justify-content:center;background:#F3F4F6;color:var(--ink);text-decoration:none;border-radius:10px;font-weight:600;font-size:13px;padding:11px 10px;border:1px solid var(--bdr);}
+.web-link:hover{background:#E5E7EB;}
+.empty{text-align:center;padding:60px 20px;color:var(--mut);font-size:16px;}
+.hidden{display:none !important;}
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#111827;color:#fff;padding:12px 20px;border-radius:12px;font-size:14px;box-shadow:0 12px 30px rgba(0,0,0,.28);z-index:99;max-width:92vw;text-align:center;}
+footer{background:#0D1B17;color:#99F6E4;text-align:center;padding:28px 20px;font-size:13px;}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="kicker">Razonamiento Abductivo · Capital &lt; Q5,000 · Exclusivos 1 de 1</span>
+    <h1>Micronegocios Guatemala</h1>
+    <p class="lead">30 oportunidades reales de micronegocios en Guatemala diseñadas para arrancar con menos de <strong>Q5,000</strong>. Cada plan detallado se vende una sola vez por <strong>Q250</strong> vía Stripe Checkout: al descargarse, se marca permanentemente como <strong>VENDIDO</strong>.</p>
+    <div class="stats">
+      <div class="stat"><span>Micronegocios</span><strong>30 fichas</strong></div>
+      <div class="stat"><span>Rango de capital</span><strong>Q1,100 – Q4,700</strong></div>
+      <div class="stat"><span>Capital promedio</span><strong>Q2,993</strong></div>
+      <div class="stat"><span>Plan exclusivo (1 de 1)</span><strong>Q250.00</strong></div>
+    </div>
+  </div>
+</header>
+
+<section class="controls">
+  <div class="ctrl-grid">
+    <input id="searchInput" type="search" placeholder="Buscar por nombre, zona, rubro o problema...">
+    <select id="clusterFilter">
+      <option value="all">Todas las categorías (6)</option>
+      <option value="hogar">Hogar y Condominios</option>
+<option value="alimentos">Alimentos y Oficina</option>
+<option value="mascotas">Mascotas y Cuidado Personal</option>
+<option value="digital">Servicios Digitales y PYMES</option>
+<option value="educacion">Educación y Micro-eventos</option>
+<option value="movilidad">Movilidad y Economía Circular</option>
+    </select>
+    <select id="invFilter">
+      <option value="all">Todo capital (&lt; Q5,000)</option>
+      <option value="low">Menos de Q2,000</option>
+      <option value="mid">Q2,000 a Q3,500</option>
+      <option value="high">Q3,501 a Q4,900</option>
+    </select>
+    <div class="count-pill" id="countPill">30 disponibles</div>
+  </div>
+</section>
+
+<main>
+  <div class="grid" id="cardsGrid">
+    
+    <article class="card" id="ficha-01" data-num="1" data-cluster="hogar" data-inv="3800" data-search="limpiatinaco gt lavado y desinfección certificada de cisternas y tinacos más del 70% de las casas urbanas dependen de tinacos o cisternas que acumulan sedimento y bacterias, pero pocas familias los limpian cada 6 meses por falta de un servicio puntual y confiable. ofrecer lavado a presión, desinfección grado alimenticio y reporte fotográfico antes/después por q250–q380, con recordatorio automático por whatsapp a los 6 meses para generar recurrencia. mixco, san cristóbal, zona 11, zona 12 y villa nueva hogar y condominios">
+      <div class="card-media">
+        <img src="assets/img/01.jpg" alt="LimpiaTinaco GT" loading="lazy">
+        <span class="pill-cat">Hogar y Condominios</span>
+        <span class="pill-inv">Inicia con Q3,800</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 01 · LimpiaTinaco GT</span>
+          <span class="status-badge" data-status-badge="1">Disponible · Q250</span>
+        </div>
+        <h3>Lavado y desinfección certificada de cisternas y tinacos</h3>
+        <p class="obs"><strong>Observación (O):</strong> Más del 70% de las casas urbanas dependen de tinacos o cisternas que acumulan sedimento y bacterias, pero pocas familias los limpian cada 6 meses por falta de un servicio puntual y confiable.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Ofrecer lavado a presión, desinfección grado alimenticio y reporte fotográfico antes/después por Q250–Q380, con recordatorio automático por WhatsApp a los 6 meses para generar recurrencia.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Mixco, San Cristóbal, Zona 11, Zona 12 y Villa Nueva</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q3,800</strong><small>US$494</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q96,000</strong><small>US$12,468</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q57,600</strong><small>Margen 60%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 1516%</strong><small>Q280/servicio</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="1" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/01-limpiatinaco-gt-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-02" data-num="2" data-cluster="hogar" data-inv="4200" data-search="sellatecho express impermeabilización preventiva de terrazas y goteras cada mayo las lluvias generan miles de emergencias por filtraciones en terrazas de concreto, y los propietarios evitan contratar constructoras grandes por presupuestos inflados o demoras. especializarse en impermeabilización rápida de terrazas medianas (40–100 m²) en un solo día con elastomérico de 5 años, cobrando por metro cuadrado con garantía escrita. ciudad de guatemala, mixco, santa catarina pinula y antigua hogar y condominios">
+      <div class="card-media">
+        <img src="assets/img/02.jpg" alt="SellaTecho Express" loading="lazy">
+        <span class="pill-cat">Hogar y Condominios</span>
+        <span class="pill-inv">Inicia con Q4,200</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 02 · SellaTecho Express</span>
+          <span class="status-badge" data-status-badge="2">Disponible · Q250</span>
+        </div>
+        <h3>Impermeabilización preventiva de terrazas y goteras</h3>
+        <p class="obs"><strong>Observación (O):</strong> Cada mayo las lluvias generan miles de emergencias por filtraciones en terrazas de concreto, y los propietarios evitan contratar constructoras grandes por presupuestos inflados o demoras.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Especializarse en impermeabilización rápida de terrazas medianas (40–100 m²) en un solo día con elastomérico de 5 años, cobrando por metro cuadrado con garantía escrita.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Ciudad de Guatemala, Mixco, Santa Catarina Pinula y Antigua</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q4,200</strong><small>US$545</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q132,000</strong><small>US$17,143</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q63,360</strong><small>Margen 48%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 1509%</strong><small>Q2,200/terraza</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="2" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/02-sellatecho-express-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-03" data-num="3" data-cluster="hogar" data-inv="4600" data-search="brillosofá domicilio lavado profundo de salas, colchones y alfombras a domicilio familias con niños y mascotas acumulan manchas y ácaros en sofás y colchones, pero trasladar muebles es imposible y los servicios tradicionales tardan días en agendar. operar con inyectora-extractora portátil de inyección/succión en seco-húmedo a domicilio, dejando muebles desinfectados y listos en 3 horas con reserva directa por whatsapp. zonas 10, 14, 15, 16, carretera a el salvador y san cristóbal hogar y condominios">
+      <div class="card-media">
+        <img src="assets/img/03.jpg" alt="BrilloSofá Domicilio" loading="lazy">
+        <span class="pill-cat">Hogar y Condominios</span>
+        <span class="pill-inv">Inicia con Q4,600</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 03 · BrilloSofá Domicilio</span>
+          <span class="status-badge" data-status-badge="3">Disponible · Q250</span>
+        </div>
+        <h3>Lavado profundo de salas, colchones y alfombras a domicilio</h3>
+        <p class="obs"><strong>Observación (O):</strong> Familias con niños y mascotas acumulan manchas y ácaros en sofás y colchones, pero trasladar muebles es imposible y los servicios tradicionales tardan días en agendar.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Operar con inyectora-extractora portátil de inyección/succión en seco-húmedo a domicilio, dejando muebles desinfectados y listos en 3 horas con reserva directa por WhatsApp.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Zonas 10, 14, 15, 16, Carretera a El Salvador y San Cristóbal</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q4,600</strong><small>US$597</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q118,000</strong><small>US$15,325</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q73,160</strong><small>Margen 62%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 1590%</strong><small>Q360/visita</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="3" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/03-brillosofa-domicilio-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-04" data-num="4" data-cluster="hogar" data-inv="3400" data-search="ceroplaga eco control ecológico de plagas para apartamentos y casas con mascotas las familias con bebés o mascotas rechazan las fumigaciones tradicionales por olor tóxico y necesidad de desalojar la vivienda durante horas. ofrecer control focalizado con geles biodegradables, trampas y aspersión botánica sin olor que no exige desalojar el hogar, vendido como visita única o plan trimestral. área metropolitana de guatemala y sacatepéquez hogar y condominios">
+      <div class="card-media">
+        <img src="assets/img/04.jpg" alt="CeroPlaga Eco" loading="lazy">
+        <span class="pill-cat">Hogar y Condominios</span>
+        <span class="pill-inv">Inicia con Q3,400</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 04 · CeroPlaga Eco</span>
+          <span class="status-badge" data-status-badge="4">Disponible · Q250</span>
+        </div>
+        <h3>Control ecológico de plagas para apartamentos y casas con mascotas</h3>
+        <p class="obs"><strong>Observación (O):</strong> Las familias con bebés o mascotas rechazan las fumigaciones tradicionales por olor tóxico y necesidad de desalojar la vivienda durante horas.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Ofrecer control focalizado con geles biodegradables, trampas y aspersión botánica sin olor que no exige desalojar el hogar, vendido como visita única o plan trimestral.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Área Metropolitana de Guatemala y Sacatepéquez</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q3,400</strong><small>US$442</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q88,000</strong><small>US$11,429</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q58,080</strong><small>Margen 66%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 1708%</strong><small>Q260/visita</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="4" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/04-ceroplaga-eco-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-05" data-num="5" data-cluster="hogar" data-inv="2900" data-search="jardínbalcón gt diseño y mantenimiento mensual de macetohuertos y balcones urbanos el auge de torres de apartamentos en la capital dejó a miles de jóvenes profesionales con balcones vacíos que desean plantas y hierbas frescas, pero sus plantas mueren por mal sustrato o riego. instalar kits de macetohuerto o balcón verde adaptados a la luz del apartamento (q650–q1,400) y ofrecer mantenimiento mensual por q175 (poda, abono y control orgánico). zonas 4, 10, 13, 14, 15 y 16 hogar y condominios">
+      <div class="card-media">
+        <img src="assets/img/05.jpg" alt="JardínBalcón GT" loading="lazy">
+        <span class="pill-cat">Hogar y Condominios</span>
+        <span class="pill-inv">Inicia con Q2,900</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 05 · JardínBalcón GT</span>
+          <span class="status-badge" data-status-badge="5">Disponible · Q250</span>
+        </div>
+        <h3>Diseño y mantenimiento mensual de macetohuertos y balcones urbanos</h3>
+        <p class="obs"><strong>Observación (O):</strong> El auge de torres de apartamentos en la capital dejó a miles de jóvenes profesionales con balcones vacíos que desean plantas y hierbas frescas, pero sus plantas mueren por mal sustrato o riego.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Instalar kits de macetohuerto o balcón verde adaptados a la luz del apartamento (Q650–Q1,400) y ofrecer mantenimiento mensual por Q175 (poda, abono y control orgánico).</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Zonas 4, 10, 13, 14, 15 y 16</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q2,900</strong><small>US$377</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q84,000</strong><small>US$10,909</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q48,720</strong><small>Margen 58%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 1680%</strong><small>Q850/montaje</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="5" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/05-jardinbalcon-gt-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-06" data-num="6" data-cluster="alimentos" data-inv="3600" data-search="loncherapro gt almuerzos balanceados por suscripción semanal para oficinistas oficinistas gastan q45–q65 diarios en comida rápida alta en grasa o pierden tiempo cocinando los domingos, y las plataformas de delivery encarecen el almuerzo con comisiones del 25–30%. vender suscripciones prepagadas de 5 almuerzos semanales (q185/semana) cocinados en cocina doméstica habilitada y entregados en ruta fija por edificio antes del mediodía. zonas 4, 9, 10, 13 y 14 (entrega corporativa) alimentos y oficina">
+      <div class="card-media">
+        <img src="assets/img/06.jpg" alt="LoncheraPro GT" loading="lazy">
+        <span class="pill-cat">Alimentos y Oficina</span>
+        <span class="pill-inv">Inicia con Q3,600</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 06 · LoncheraPro GT</span>
+          <span class="status-badge" data-status-badge="6">Disponible · Q250</span>
+        </div>
+        <h3>Almuerzos balanceados por suscripción semanal para oficinistas</h3>
+        <p class="obs"><strong>Observación (O):</strong> Oficinistas gastan Q45–Q65 diarios en comida rápida alta en grasa o pierden tiempo cocinando los domingos, y las plataformas de delivery encarecen el almuerzo con comisiones del 25–30%.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Vender suscripciones prepagadas de 5 almuerzos semanales (Q185/semana) cocinados en cocina doméstica habilitada y entregados en ruta fija por edificio antes del mediodía.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Zonas 4, 9, 10, 13 y 14 (entrega corporativa)</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q3,600</strong><small>US$468</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q192,000</strong><small>US$24,935</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q76,800</strong><small>Margen 40%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 2133%</strong><small>Q185/semana</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="6" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/06-loncherapro-gt-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-07" data-num="7" data-cluster="alimentos" data-inv="3200" data-search="caféoficina bolsa suscripción quincenal de café de altura recién molido para despachos guatemala produce café de clase mundial, pero la mayoría de oficinas pequeñas sirve café soluble genérico porque comprar en grano fresco requiere ir a tostadores y gestionar pedidos. curar café de fincas de antigua, huehuetenango o acatenango tostado semanalmente bajo marca propia (maquila de tueste) y entregarlo por suscripción quincenal a despachos. oficinas, clínicas y bufetes en ciudad de guatemala alimentos y oficina">
+      <div class="card-media">
+        <img src="assets/img/07.jpg" alt="CaféOficina Bolsa" loading="lazy">
+        <span class="pill-cat">Alimentos y Oficina</span>
+        <span class="pill-inv">Inicia con Q3,200</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 07 · CaféOficina Bolsa</span>
+          <span class="status-badge" data-status-badge="7">Disponible · Q250</span>
+        </div>
+        <h3>Suscripción quincenal de café de altura recién molido para despachos</h3>
+        <p class="obs"><strong>Observación (O):</strong> Guatemala produce café de clase mundial, pero la mayoría de oficinas pequeñas sirve café soluble genérico porque comprar en grano fresco requiere ir a tostadores y gestionar pedidos.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Curar café de fincas de Antigua, Huehuetenango o Acatenango tostado semanalmente bajo marca propia (maquila de tueste) y entregarlo por suscripción quincenal a despachos.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Oficinas, clínicas y bufetes en Ciudad de Guatemala</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q3,200</strong><small>US$416</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q114,000</strong><small>US$14,805</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q51,300</strong><small>Margen 45%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 1603%</strong><small>Q295/mes</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="7" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/07-cafeoficina-bolsa-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-08" data-num="8" data-cluster="alimentos" data-inv="4400" data-search="snackchapín fit fruta tropical deshidratada y mix de semillas sin azúcar añadida consumidores urbanos buscan snacks saludables para oficina y loncheras escolares, pero las opciones importadas cuestan q25–q40 por bolsa mientras guatemala tiene fruta local barata y abundante. deshidratar mango, piña, banano y manzana en lotes controlados con deshidratador eléctrico de bandejas, empacados en bolsas stand-up de 60 g a q15–q18 para gimnasios y oficinas. gimnasios, colegios, tiendas saludables y venta directa por whatsapp alimentos y oficina">
+      <div class="card-media">
+        <img src="assets/img/08.jpg" alt="SnackChapín Fit" loading="lazy">
+        <span class="pill-cat">Alimentos y Oficina</span>
+        <span class="pill-inv">Inicia con Q4,400</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 08 · SnackChapín Fit</span>
+          <span class="status-badge" data-status-badge="8">Disponible · Q250</span>
+        </div>
+        <h3>Fruta tropical deshidratada y mix de semillas sin azúcar añadida</h3>
+        <p class="obs"><strong>Observación (O):</strong> Consumidores urbanos buscan snacks saludables para oficina y loncheras escolares, pero las opciones importadas cuestan Q25–Q40 por bolsa mientras Guatemala tiene fruta local barata y abundante.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Deshidratar mango, piña, banano y manzana en lotes controlados con deshidratador eléctrico de bandejas, empacados en bolsas stand-up de 60 g a Q15–Q18 para gimnasios y oficinas.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Gimnasios, colegios, tiendas saludables y venta directa por WhatsApp</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q4,400</strong><small>US$571</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q108,000</strong><small>US$14,026</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q54,000</strong><small>Margen 50%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>2 mes · 1227%</strong><small>Q140/caja 10u</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="8" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/08-snackchapin-fit-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-09" data-num="9" data-cluster="alimentos" data-inv="2800" data-search="salsaabuela gourmet salsas artesanales de cobanero, chiltepe y chirmol ahumado el paladar guatemalteco ama el picante artesanal en churrascos y almuerzos, pero las salsas industriales saben a vinagre artificial y el consumidor carece de tiempo para tatemar chiles. producir 3 recetas insignia en frascos de vidrio esterilizados de 220 ml (cobanero ahumado, chiltepe con limón y chirmol de leña) vendidos en tríos de regalo y tiendas gourmet. carnicerías boutique, churrasqueras, ferias y entregas en capital alimentos y oficina">
+      <div class="card-media">
+        <img src="assets/img/09.jpg" alt="SalsaAbuela Gourmet" loading="lazy">
+        <span class="pill-cat">Alimentos y Oficina</span>
+        <span class="pill-inv">Inicia con Q2,800</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 09 · SalsaAbuela Gourmet</span>
+          <span class="status-badge" data-status-badge="9">Disponible · Q250</span>
+        </div>
+        <h3>Salsas artesanales de cobanero, chiltepe y chirmol ahumado</h3>
+        <p class="obs"><strong>Observación (O):</strong> El paladar guatemalteco ama el picante artesanal en churrascos y almuerzos, pero las salsas industriales saben a vinagre artificial y el consumidor carece de tiempo para tatemar chiles.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Producir 3 recetas insignia en frascos de vidrio esterilizados de 220 ml (cobanero ahumado, chiltepe con limón y chirmol de leña) vendidos en tríos de regalo y tiendas gourmet.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Carnicerías boutique, churrasqueras, ferias y entregas en capital</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q2,800</strong><small>US$364</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q86,000</strong><small>US$11,169</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q48,160</strong><small>Margen 56%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 1720%</strong><small>Q95/trío</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="9" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/09-salsaabuela-gourmet-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-10" data-num="10" data-cluster="alimentos" data-inv="2500" data-search="desayunosorpresa gt bandejas personalizadas de desayunos corporativos y fechas especiales empresas y familias buscan detalles memorables para cumpleaños, aniversarios y bienvenida de empleados, pero las floristerías tradicionales son repetitivas y caras. armar bandejas curadas bajo pedido con al menos 24 horas de anticipación, combinando panadería artesanal local, fruta fresca, jugo natural y tarjeta personalizada sin mantener inventario perecedero. ciudad de guatemala, mixco, carretera a el salvador y antigua alimentos y oficina">
+      <div class="card-media">
+        <img src="assets/img/10.jpg" alt="DesayunoSorpresa GT" loading="lazy">
+        <span class="pill-cat">Alimentos y Oficina</span>
+        <span class="pill-inv">Inicia con Q2,500</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 10 · DesayunoSorpresa GT</span>
+          <span class="status-badge" data-status-badge="10">Disponible · Q250</span>
+        </div>
+        <h3>Bandejas personalizadas de desayunos corporativos y fechas especiales</h3>
+        <p class="obs"><strong>Observación (O):</strong> Empresas y familias buscan detalles memorables para cumpleaños, aniversarios y bienvenida de empleados, pero las floristerías tradicionales son repetitivas y caras.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Armar bandejas curadas bajo pedido con al menos 24 horas de anticipación, combinando panadería artesanal local, fruta fresca, jugo natural y tarjeta personalizada sin mantener inventario perecedero.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Ciudad de Guatemala, Mixco, Carretera a El Salvador y Antigua</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q2,500</strong><small>US$325</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q112,000</strong><small>US$14,545</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q51,520</strong><small>Margen 46%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 2061%</strong><small>Q285/bandeja</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="10" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/10-desayunosorpresa-gt-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-11" data-num="11" data-cluster="mascotas" data-inv="1800" data-search="paseoseguro gt paseos con rastreo gps y cuidado diurno de perros en condominios dueños de mascotas que trabajan 9–10 horas en oficina sufren por dejar solos a sus perros, pero desconfían de paseadores informales sin protocolos ni reportes en tiempo real. ofrecer paseos estructurados de 45 minutos en grupos de máximo 3 perros compatibles, enviando ubicación en vivo, foto y reporte de hidratación por whatsapp al terminar. zonas 10, 14, 15, 16 y condominios de carretera a el salvador mascotas y cuidado personal">
+      <div class="card-media">
+        <img src="assets/img/11.jpg" alt="PaseoSeguro GT" loading="lazy">
+        <span class="pill-cat">Mascotas y Cuidado Personal</span>
+        <span class="pill-inv">Inicia con Q1,800</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 11 · PaseoSeguro GT</span>
+          <span class="status-badge" data-status-badge="11">Disponible · Q250</span>
+        </div>
+        <h3>Paseos con rastreo GPS y cuidado diurno de perros en condominios</h3>
+        <p class="obs"><strong>Observación (O):</strong> Dueños de mascotas que trabajan 9–10 horas en oficina sufren por dejar solos a sus perros, pero desconfían de paseadores informales sin protocolos ni reportes en tiempo real.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Ofrecer paseos estructurados de 45 minutos en grupos de máximo 3 perros compatibles, enviando ubicación en vivo, foto y reporte de hidratación por WhatsApp al terminar.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Zonas 10, 14, 15, 16 y condominios de Carretera a El Salvador</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q1,800</strong><small>US$234</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q93,600</strong><small>US$12,156</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q76,752</strong><small>Margen 82%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 4264%</strong><small>Q650/mes</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="11" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/11-paseoseguro-gt-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-12" data-num="12" data-cluster="mascotas" data-inv="4500" data-search="bañopeludo móvil baño higiénico, corte de uñas y deslanado de mascotas a domicilio llevar perros grandes o ansiosos a la veterinaria implica ensuciar el carro, perder medio sábado en tráfico y someter a la mascota a estrés en jaulas de espera. llevar un kit portátil profesional (secadora silenciosa, mesa/tapete antideslizante, champú hipoalergénico y cortaúñas) al patio o lavandería del cliente en citas de 60 minutos. mixco, san cristóbal, zona 11, zona 15 y zona 16 mascotas y cuidado personal">
+      <div class="card-media">
+        <img src="assets/img/12.jpg" alt="BañoPeludo Móvil" loading="lazy">
+        <span class="pill-cat">Mascotas y Cuidado Personal</span>
+        <span class="pill-inv">Inicia con Q4,500</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 12 · BañoPeludo Móvil</span>
+          <span class="status-badge" data-status-badge="12">Disponible · Q250</span>
+        </div>
+        <h3>Baño higiénico, corte de uñas y deslanado de mascotas a domicilio</h3>
+        <p class="obs"><strong>Observación (O):</strong> Llevar perros grandes o ansiosos a la veterinaria implica ensuciar el carro, perder medio sábado en tráfico y someter a la mascota a estrés en jaulas de espera.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Llevar un kit portátil profesional (secadora silenciosa, mesa/tapete antideslizante, champú hipoalergénico y cortaúñas) al patio o lavandería del cliente en citas de 60 minutos.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Mixco, San Cristóbal, Zona 11, Zona 15 y Zona 16</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q4,500</strong><small>US$584</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q92,000</strong><small>US$11,948</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q64,400</strong><small>Margen 70%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 1431%</strong><small>Q165/baño</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="12" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/12-banopeludo-movil-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-13" data-num="13" data-cluster="mascotas" data-inv="3500" data-search="barbacasa gt barbería ejecutiva y recorte de barba a domicilio ejecutivos con agendas saturadas y adultos mayores con movilidad reducida pierden hasta 2 horas entre tráfico y espera para un corte de 30 minutos. brindar barbería premium a domicilio con equipo inalámbrico esterilizado, toalla caliente y limpieza total al finalizar, reservando en horarios tempranos (6:30 a.m.) o nocturnos. zonas 10, 14, 15, 16 y residenciales de carretera a el salvador mascotas y cuidado personal">
+      <div class="card-media">
+        <img src="assets/img/13.jpg" alt="BarbaCasa GT" loading="lazy">
+        <span class="pill-cat">Mascotas y Cuidado Personal</span>
+        <span class="pill-inv">Inicia con Q3,500</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 13 · BarbaCasa GT</span>
+          <span class="status-badge" data-status-badge="13">Disponible · Q250</span>
+        </div>
+        <h3>Barbería ejecutiva y recorte de barba a domicilio</h3>
+        <p class="obs"><strong>Observación (O):</strong> Ejecutivos con agendas saturadas y adultos mayores con movilidad reducida pierden hasta 2 horas entre tráfico y espera para un corte de 30 minutos.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Brindar barbería premium a domicilio con equipo inalámbrico esterilizado, toalla caliente y limpieza total al finalizar, reservando en horarios tempranos (6:30 a.m.) o nocturnos.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Zonas 10, 14, 15, 16 y residenciales de Carretera a El Salvador</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q3,500</strong><small>US$455</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q98,000</strong><small>US$12,727</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q75,460</strong><small>Margen 77%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 2156%</strong><small>Q145/cita</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="13" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/13-barbacasa-gt-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-14" data-num="14" data-cluster="mascotas" data-inv="3900" data-search="uñasexpress domicilio manicura semipermanente y cuidado de uñas a domicilio mujeres profesionales y madres jóvenes quieren uñas impecables cada 2–3 semanas, pero el tráfico para ir al salón y los tiempos de espera les quitan horas valiosas. ofrecer manicura rusa y gel semipermanente a domicilio con maletín higiénico, lámpara led portátil y catálogo de tonos neutros modernos, con opción de cita grupal para amigas u oficina. ciudad de guatemala, mixco y santa catarina pinula mascotas y cuidado personal">
+      <div class="card-media">
+        <img src="assets/img/14.jpg" alt="UñasExpress Domicilio" loading="lazy">
+        <span class="pill-cat">Mascotas y Cuidado Personal</span>
+        <span class="pill-inv">Inicia con Q3,900</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 14 · UñasExpress Domicilio</span>
+          <span class="status-badge" data-status-badge="14">Disponible · Q250</span>
+        </div>
+        <h3>Manicura semipermanente y cuidado de uñas a domicilio</h3>
+        <p class="obs"><strong>Observación (O):</strong> Mujeres profesionales y madres jóvenes quieren uñas impecables cada 2–3 semanas, pero el tráfico para ir al salón y los tiempos de espera les quitan horas valiosas.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Ofrecer manicura rusa y gel semipermanente a domicilio con maletín higiénico, lámpara LED portátil y catálogo de tonos neutros modernos, con opción de cita grupal para amigas u oficina.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Ciudad de Guatemala, Mixco y Santa Catarina Pinula</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q3,900</strong><small>US$506</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q96,000</strong><small>US$12,468</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q69,120</strong><small>Margen 72%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 1772%</strong><small>Q145/sesión</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="14" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/14-unasexpress-domicilio-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-15" data-num="15" data-cluster="mascotas" data-inv="1500" data-search="cuidamayor compañía acompañamiento confiable por horas para adultos mayores hijos que trabajan tiempo completo o viven en el extranjero se angustian cuando sus padres mayores deben asistir solos a citas médicas, laboratorios, banco o paseos. brindar acompañamiento humano no médico por bloques de 2 a 4 horas (citas médicas, toma de notas del doctor, compras, compañía en casa) con verificación de antecedentes y reporte por whatsapp a la familia. zonas 10, 11, 12, 14, 15, mixco y antigua mascotas y cuidado personal">
+      <div class="card-media">
+        <img src="assets/img/15.jpg" alt="CuidaMayor Compañía" loading="lazy">
+        <span class="pill-cat">Mascotas y Cuidado Personal</span>
+        <span class="pill-inv">Inicia con Q1,500</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 15 · CuidaMayor Compañía</span>
+          <span class="status-badge" data-status-badge="15">Disponible · Q250</span>
+        </div>
+        <h3>Acompañamiento confiable por horas para adultos mayores</h3>
+        <p class="obs"><strong>Observación (O):</strong> Hijos que trabajan tiempo completo o viven en el extranjero se angustian cuando sus padres mayores deben asistir solos a citas médicas, laboratorios, banco o paseos.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Brindar acompañamiento humano no médico por bloques de 2 a 4 horas (citas médicas, toma de notas del doctor, compras, compañía en casa) con verificación de antecedentes y reporte por WhatsApp a la familia.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Zonas 10, 11, 12, 14, 15, Mixco y Antigua</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q1,500</strong><small>US$195</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q84,000</strong><small>US$10,909</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q70,560</strong><small>Margen 84%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 4704%</strong><small>Q240/bloque</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="15" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/15-cuidamayor-compania-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-16" data-num="16" data-cluster="digital" data-inv="1200" data-search="menúwhatsapp gt catálogos digitales y pedidos automatizados por whatsapp para comercios más del 90% de los consumidores guatemaltecos compra o consulta por whatsapp, pero miles de comercios envían fotos borrosas de menús y pierden ventas por responder tarde. crear un menú/catálogo web ultrarrápido con carrito que envía el pedido estructurado directo al whatsapp del negocio, entregado en 48 horas por q450 pago único + q125/mes de actualización. comedores, panaderías, farmacias y tiendas de todo el país servicios digitales y pymes">
+      <div class="card-media">
+        <img src="assets/img/16.jpg" alt="MenúWhatsApp GT" loading="lazy">
+        <span class="pill-cat">Servicios Digitales y PYMES</span>
+        <span class="pill-inv">Inicia con Q1,200</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 16 · MenúWhatsApp GT</span>
+          <span class="status-badge" data-status-badge="16">Disponible · Q250</span>
+        </div>
+        <h3>Catálogos digitales y pedidos automatizados por WhatsApp para comercios</h3>
+        <p class="obs"><strong>Observación (O):</strong> Más del 90% de los consumidores guatemaltecos compra o consulta por WhatsApp, pero miles de comercios envían fotos borrosas de menús y pierden ventas por responder tarde.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Crear un menú/catálogo web ultrarrápido con carrito que envía el pedido estructurado directo al WhatsApp del negocio, entregado en 48 horas por Q450 pago único + Q125/mes de actualización.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Comedores, panaderías, farmacias y tiendas de todo el país</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q1,200</strong><small>US$156</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q96,000</strong><small>US$12,468</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q81,600</strong><small>Margen 85%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 6800%</strong><small>Q450/setup</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="16" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/16-menuwhatsapp-gt-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-17" data-num="17" data-cluster="digital" data-inv="1600" data-search="mapsvisible gt optimización de google maps y reseñas para clínicas y negocios locales cuando un guatemalteco busca &quot;dentista cerca&quot; o &quot;taller zona 11&quot;, el 80% de negocios locales tiene horarios desactualizados, cero fotos profesionales y perfiles sin verificar. vender un paquete llave en mano de q550 que verifica y optimiza google business profile, toma 15 fotos profesionales con smartphone en trípode e instala un acrílico con qr para recolectar reseñas 5 estrellas. clínicas dentales, talleres, restaurantes y ferreterías en gt servicios digitales y pymes">
+      <div class="card-media">
+        <img src="assets/img/17.jpg" alt="MapsVisible GT" loading="lazy">
+        <span class="pill-cat">Servicios Digitales y PYMES</span>
+        <span class="pill-inv">Inicia con Q1,600</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 17 · MapsVisible GT</span>
+          <span class="status-badge" data-status-badge="17">Disponible · Q250</span>
+        </div>
+        <h3>Optimización de Google Maps y reseñas para clínicas y negocios locales</h3>
+        <p class="obs"><strong>Observación (O):</strong> Cuando un guatemalteco busca &quot;dentista cerca&quot; o &quot;taller zona 11&quot;, el 80% de negocios locales tiene horarios desactualizados, cero fotos profesionales y perfiles sin verificar.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Vender un paquete llave en mano de Q550 que verifica y optimiza Google Business Profile, toma 15 fotos profesionales con smartphone en trípode e instala un acrílico con QR para recolectar reseñas 5 estrellas.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Clínicas dentales, talleres, restaurantes y ferreterías en GT</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q1,600</strong><small>US$208</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q92,000</strong><small>US$11,948</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q78,200</strong><small>Margen 85%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 4888%</strong><small>Q550/negocio</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="17" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/17-mapsvisible-gt-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-18" data-num="18" data-cluster="digital" data-inv="3200" data-search="reelexpress pyme paquetes mensuales de 8 reels grabados con smartphone para comercios las agencias de marketing cobran q4,000–q8,000 al mes, fuera del alcance de comercios pequeños que necesitan videos verticales constantes en tiktok e instagram para atraer clientes. ofrecer una sesión mensual de 2 horas en el local con smartphone + estabilizador + micrófono inalámbrico, entregando 8 videos verticales editados con subtítulos por q1,100/mes. restaurantes, salones, gimnasios y tiendas en ciudad de guatemala y antigua servicios digitales y pymes">
+      <div class="card-media">
+        <img src="assets/img/18.jpg" alt="ReelExpress PYME" loading="lazy">
+        <span class="pill-cat">Servicios Digitales y PYMES</span>
+        <span class="pill-inv">Inicia con Q3,200</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 18 · ReelExpress PYME</span>
+          <span class="status-badge" data-status-badge="18">Disponible · Q250</span>
+        </div>
+        <h3>Paquetes mensuales de 8 reels grabados con smartphone para comercios</h3>
+        <p class="obs"><strong>Observación (O):</strong> Las agencias de marketing cobran Q4,000–Q8,000 al mes, fuera del alcance de comercios pequeños que necesitan videos verticales constantes en TikTok e Instagram para atraer clientes.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Ofrecer una sesión mensual de 2 horas en el local con smartphone + estabilizador + micrófono inalámbrico, entregando 8 videos verticales editados con subtítulos por Q1,100/mes.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Restaurantes, salones, gimnasios y tiendas en Ciudad de Guatemala y Antigua</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q3,200</strong><small>US$416</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q110,000</strong><small>US$14,286</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q88,000</strong><small>Margen 80%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 2750%</strong><small>Q1,100/mes</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="18" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/18-reelexpress-pyme-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-19" data-num="19" data-cluster="digital" data-inv="1900" data-search="ordensat micro organización administrativa y control fel para profesionales independientes miles de pequeños contribuyentes pagan multas o pierden horas cada fin de mes por desorden en facturas fel, recibos y recordatorios de declaración antes del cierre mensual. ofrecer asistencia administrativa remota (clasificación de facturas fel, reporte mensual de ingresos/gastos en hoja limpia y coordinación con su contador) por q250/mes por cliente. médicos, arquitectos, consultores y freelancers en toda guatemala servicios digitales y pymes">
+      <div class="card-media">
+        <img src="assets/img/19.jpg" alt="OrdenSAT Micro" loading="lazy">
+        <span class="pill-cat">Servicios Digitales y PYMES</span>
+        <span class="pill-inv">Inicia con Q1,900</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 19 · OrdenSAT Micro</span>
+          <span class="status-badge" data-status-badge="19">Disponible · Q250</span>
+        </div>
+        <h3>Organización administrativa y control FEL para profesionales independientes</h3>
+        <p class="obs"><strong>Observación (O):</strong> Miles de Pequeños Contribuyentes pagan multas o pierden horas cada fin de mes por desorden en facturas FEL, recibos y recordatorios de declaración antes del cierre mensual.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Ofrecer asistencia administrativa remota (clasificación de facturas FEL, reporte mensual de ingresos/gastos en hoja limpia y coordinación con su contador) por Q250/mes por cliente.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Médicos, arquitectos, consultores y freelancers en toda Guatemala</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q1,900</strong><small>US$247</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q84,000</strong><small>US$10,909</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q71,400</strong><small>Margen 85%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 3758%</strong><small>Q280/mes</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="19" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/19-ordensat-micro-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-20" data-num="20" data-cluster="digital" data-inv="1100" data-search="cvimpacto gt currículums optimizados ats, perfil linkedin y simulación de entrevistas miles de candidatos calificados son descartados automáticamente por currículums desordenados que no pasan filtros ats ni destacan logros cuantificables. entregar en 48 horas un cv bilingüe o en español optimizado para ats, optimización de linkedin y una sesión de 30 minutos de entrevista simulada por q220–q350. jóvenes profesionales y graduados en toda guatemala (100% remoto) servicios digitales y pymes">
+      <div class="card-media">
+        <img src="assets/img/20.jpg" alt="CVImpacto GT" loading="lazy">
+        <span class="pill-cat">Servicios Digitales y PYMES</span>
+        <span class="pill-inv">Inicia con Q1,100</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 20 · CVImpacto GT</span>
+          <span class="status-badge" data-status-badge="20">Disponible · Q250</span>
+        </div>
+        <h3>Currículums optimizados ATS, perfil LinkedIn y simulación de entrevistas</h3>
+        <p class="obs"><strong>Observación (O):</strong> Miles de candidatos calificados son descartados automáticamente por currículums desordenados que no pasan filtros ATS ni destacan logros cuantificables.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Entregar en 48 horas un CV bilingüe o en español optimizado para ATS, optimización de LinkedIn y una sesión de 30 minutos de entrevista simulada por Q220–Q350.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Jóvenes profesionales y graduados en toda Guatemala (100% remoto)</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q1,100</strong><small>US$143</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q78,000</strong><small>US$10,130</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q68,640</strong><small>Margen 88%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 6240%</strong><small>Q260/paquete</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="20" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/20-cvimpacto-gt-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-21" data-num="21" data-cluster="educacion" data-inv="1400" data-search="matefácil tutor refuerzo escolar de matemáticas y física en microgrupos padres pagan q150–q250 por hora en tutorías individuales sin seguimiento, mientras muchos estudiantes reprueban matemática y física por vacíos acumulados desde primaria. formar microgrupos de 4 estudiantes del mismo grado (2 veces por semana vía zoom o en salón de condominio) cobrando q380/mes por alumno: más económico para padres y mucho más rentable por hora. nivel básico, diversificado y preparación universitaria (híbrido/zoom) educación y micro-eventos">
+      <div class="card-media">
+        <img src="assets/img/21.jpg" alt="MateFácil Tutor" loading="lazy">
+        <span class="pill-cat">Educación y Micro-eventos</span>
+        <span class="pill-inv">Inicia con Q1,400</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 21 · MateFácil Tutor</span>
+          <span class="status-badge" data-status-badge="21">Disponible · Q250</span>
+        </div>
+        <h3>Refuerzo escolar de matemáticas y física en microgrupos</h3>
+        <p class="obs"><strong>Observación (O):</strong> Padres pagan Q150–Q250 por hora en tutorías individuales sin seguimiento, mientras muchos estudiantes reprueban matemática y física por vacíos acumulados desde primaria.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Formar microgrupos de 4 estudiantes del mismo grado (2 veces por semana vía Zoom o en salón de condominio) cobrando Q380/mes por alumno: más económico para padres y mucho más rentable por hora.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Nivel básico, diversificado y preparación universitaria (híbrido/Zoom)</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q1,400</strong><small>US$182</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q91,200</strong><small>US$11,844</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q78,432</strong><small>Margen 86%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 5602%</strong><small>Q380/mes</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="21" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/21-matefacil-tutor-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-22" data-num="22" data-cluster="educacion" data-inv="1800" data-search="ingléscallcenter prep bootcamp de 4 semanas para aprobar entrevistas de call center bilingüe miles de jóvenes con inglés intermedio (b1) reprueban la entrevista de call center por nervios, falta de fluidez en roleplays y desconocimiento de pruebas versant/berlitz. ofrecer un entrenamiento intensivo práctico de 4 semanas enfocado 100% en pronunciación, roleplays de servicio al cliente y simulacros reales de entrevista por q450. toda guatemala (100% en línea vía zoom/meet) educación y micro-eventos">
+      <div class="card-media">
+        <img src="assets/img/22.jpg" alt="InglésCallCenter Prep" loading="lazy">
+        <span class="pill-cat">Educación y Micro-eventos</span>
+        <span class="pill-inv">Inicia con Q1,800</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 22 · InglésCallCenter Prep</span>
+          <span class="status-badge" data-status-badge="22">Disponible · Q250</span>
+        </div>
+        <h3>Bootcamp de 4 semanas para aprobar entrevistas de call center bilingüe</h3>
+        <p class="obs"><strong>Observación (O):</strong> Miles de jóvenes con inglés intermedio (B1) reprueban la entrevista de call center por nervios, falta de fluidez en roleplays y desconocimiento de pruebas Versant/Berlitz.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Ofrecer un entrenamiento intensivo práctico de 4 semanas enfocado 100% en pronunciación, roleplays de servicio al cliente y simulacros reales de entrevista por Q450.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Toda Guatemala (100% en línea vía Zoom/Meet)</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q1,800</strong><small>US$234</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q86,000</strong><small>US$11,169</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q73,960</strong><small>Margen 86%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 4109%</strong><small>Q450/curso</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="22" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/22-inglescallcenter-prep-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-23" data-num="23" data-cluster="educacion" data-inv="3700" data-search="fotoproducto móvil fotografía de catálogo con estudio portátil para emprendedores miles de marcas locales de ropa, joyería, velas y alimentos pierden ventas porque sus fotos se ven oscuras o caseras, pero un estudio fotográfico formal cuesta q2,500+ por sesión. montar un estudio portátil de mesa (caja de luz led plegable, fondos texturizados y smartphone de gama media-alta en trípode) para entregar 15 fotos editadas en 48 horas por q420. emprendedores de instagram, shopify y whatsapp en gt y antigua educación y micro-eventos">
+      <div class="card-media">
+        <img src="assets/img/23.jpg" alt="FotoProducto Móvil" loading="lazy">
+        <span class="pill-cat">Educación y Micro-eventos</span>
+        <span class="pill-inv">Inicia con Q3,700</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 23 · FotoProducto Móvil</span>
+          <span class="status-badge" data-status-badge="23">Disponible · Q250</span>
+        </div>
+        <h3>Fotografía de catálogo con estudio portátil para emprendedores</h3>
+        <p class="obs"><strong>Observación (O):</strong> Miles de marcas locales de ropa, joyería, velas y alimentos pierden ventas porque sus fotos se ven oscuras o caseras, pero un estudio fotográfico formal cuesta Q2,500+ por sesión.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Montar un estudio portátil de mesa (caja de luz LED plegable, fondos texturizados y smartphone de gama media-alta en trípode) para entregar 15 fotos editadas en 48 horas por Q420.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Emprendedores de Instagram, Shopify y WhatsApp en GT y Antigua</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q3,700</strong><small>US$481</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q94,000</strong><small>US$12,208</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q75,200</strong><small>Margen 80%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 2032%</strong><small>Q480/sesión</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="23" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/23-fotoproducto-movil-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-24" data-num="24" data-cluster="educacion" data-inv="4700" data-search="picnicantigua &amp; gt alquiler y montaje de picnics estéticos para propuestas y cumpleaños parejas y grupos de amigas buscan celebraciones íntimas y fotogénicas al aire libre, pero comprar mobiliario, vajilla y decoración para un solo evento resulta caro y engorroso. alquilar montajes completos de picnic (mesa baja de madera, alfombra, cojines de lino, vajilla cerámica, flores y tabla de quesos opcional) por 3 horas a q650–q1,250. antigua guatemala, ciudad vieja, zona 14, zona 16 y jardines educación y micro-eventos">
+      <div class="card-media">
+        <img src="assets/img/24.jpg" alt="PicnicAntigua &amp; GT" loading="lazy">
+        <span class="pill-cat">Educación y Micro-eventos</span>
+        <span class="pill-inv">Inicia con Q4,700</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 24 · PicnicAntigua &amp; GT</span>
+          <span class="status-badge" data-status-badge="24">Disponible · Q250</span>
+        </div>
+        <h3>Alquiler y montaje de picnics estéticos para propuestas y cumpleaños</h3>
+        <p class="obs"><strong>Observación (O):</strong> Parejas y grupos de amigas buscan celebraciones íntimas y fotogénicas al aire libre, pero comprar mobiliario, vajilla y decoración para un solo evento resulta caro y engorroso.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Alquilar montajes completos de picnic (mesa baja de madera, alfombra, cojines de lino, vajilla cerámica, flores y tabla de quesos opcional) por 3 horas a Q650–Q1,250.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Antigua Guatemala, Ciudad Vieja, Zona 14, Zona 16 y jardines</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q4,700</strong><small>US$610</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q124,000</strong><small>US$16,104</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q80,600</strong><small>Margen 65%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 1715%</strong><small>Q850/evento</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="24" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/24-picnicantigua-gt-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-25" data-num="25" data-cluster="educacion" data-inv="2600" data-search="tallerkids sábado club sabatino de ajedrez, arte y robótica básica en condominios los padres quieren reducir el tiempo de pantallas de sus hijos los sábados sin cruzar la ciudad en tráfico hacia academias costosas. llevar un club sabatino de 2 horas directamente al salón social del condominio (sin pagar renta de local) cobrando q280/mes por niño con grupos de 8–12 participantes. salones sociales de condominios en mixco, san cristóbal, z15 y z16 educación y micro-eventos">
+      <div class="card-media">
+        <img src="assets/img/25.jpg" alt="TallerKids Sábado" loading="lazy">
+        <span class="pill-cat">Educación y Micro-eventos</span>
+        <span class="pill-inv">Inicia con Q2,600</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 25 · TallerKids Sábado</span>
+          <span class="status-badge" data-status-badge="25">Disponible · Q250</span>
+        </div>
+        <h3>Club sabatino de ajedrez, arte y robótica básica en condominios</h3>
+        <p class="obs"><strong>Observación (O):</strong> Los padres quieren reducir el tiempo de pantallas de sus hijos los sábados sin cruzar la ciudad en tráfico hacia academias costosas.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Llevar un club sabatino de 2 horas directamente al salón social del condominio (sin pagar renta de local) cobrando Q280/mes por niño con grupos de 8–12 participantes.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Salones sociales de condominios en Mixco, San Cristóbal, Z15 y Z16</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q2,600</strong><small>US$338</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q84,000</strong><small>US$10,909</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q63,000</strong><small>Margen 75%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 2423%</strong><small>Q280/niño/mes</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="25" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/25-tallerkids-sabado-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-26" data-num="26" data-cluster="movilidad" data-inv="3100" data-search="lavaauto sinagua lavado ecológico en seco de vehículos en parqueos de oficinas y condominios conductores pierden 1 a 2 horas el fin de semana en filas de car wash, mientras edificios y condominios prohíben usar manguera en parqueos por desperdicio de agua y humedad. limpiar y encerar vehículos en el mismo parqueo del cliente usando polímeros encapsuladores sin agua (consume menos de 1 litro por carro), con aspirado portátil de interiores. torres de oficinas zonas 4, 9, 10, 14 y edificios residenciales movilidad y economía circular">
+      <div class="card-media">
+        <img src="assets/img/26.jpg" alt="LavaAuto SinAgua" loading="lazy">
+        <span class="pill-cat">Movilidad y Economía Circular</span>
+        <span class="pill-inv">Inicia con Q3,100</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 26 · LavaAuto SinAgua</span>
+          <span class="status-badge" data-status-badge="26">Disponible · Q250</span>
+        </div>
+        <h3>Lavado ecológico en seco de vehículos en parqueos de oficinas y condominios</h3>
+        <p class="obs"><strong>Observación (O):</strong> Conductores pierden 1 a 2 horas el fin de semana en filas de car wash, mientras edificios y condominios prohíben usar manguera en parqueos por desperdicio de agua y humedad.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Limpiar y encerar vehículos en el mismo parqueo del cliente usando polímeros encapsuladores sin agua (consume menos de 1 litro por carro), con aspirado portátil de interiores.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Torres de oficinas Zonas 4, 9, 10, 14 y edificios residenciales</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q3,100</strong><small>US$403</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q104,000</strong><small>US$13,506</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q75,920</strong><small>Margen 73%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 2449%</strong><small>Q85/lavado</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="26" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/26-lavaauto-sinagua-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-27" data-num="27" data-cluster="movilidad" data-inv="2400" data-search="farocristal gt restauración profesional de faros opacos de vehículos a domicilio el sol y la lluvia opacan y amarillean los faros de policarbonato del parque vehicular guatemalteco (mayormente vehículos importados con 5+ años), reduciendo hasta 60% la visibilidad nocturna. restaurar ambos faros a domicilio en 45 minutos (lijado progresivo, pulido con máquina inalámbrica y sellado cerámico uv) por q225 frente a q1,800+ que cuesta reemplazar los faros. parqueos residenciales y oficinas en ciudad de guatemala y mixco movilidad y economía circular">
+      <div class="card-media">
+        <img src="assets/img/27.jpg" alt="FaroCristal GT" loading="lazy">
+        <span class="pill-cat">Movilidad y Economía Circular</span>
+        <span class="pill-inv">Inicia con Q2,400</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 27 · FaroCristal GT</span>
+          <span class="status-badge" data-status-badge="27">Disponible · Q250</span>
+        </div>
+        <h3>Restauración profesional de faros opacos de vehículos a domicilio</h3>
+        <p class="obs"><strong>Observación (O):</strong> El sol y la lluvia opacan y amarillean los faros de policarbonato del parque vehicular guatemalteco (mayormente vehículos importados con 5+ años), reduciendo hasta 60% la visibilidad nocturna.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Restaurar ambos faros a domicilio en 45 minutos (lijado progresivo, pulido con máquina inalámbrica y sellado cerámico UV) por Q225 frente a Q1,800+ que cuesta reemplazar los faros.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Parqueos residenciales y oficinas en Ciudad de Guatemala y Mixco</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q2,400</strong><small>US$312</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q81,000</strong><small>US$10,519</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q66,420</strong><small>Margen 82%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 2768%</strong><small>Q225/par</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="27" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/27-farocristal-gt-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-28" data-num="28" data-cluster="movilidad" data-inv="4000" data-search="ropapaca curada curaduría, vaporizado y venta en vivo de prendas vintage seleccionadas el consumidor joven ama encontrar marcas y denim de calidad a buen precio, pero detesta pasar horas buscando entre montones desordenados de paca sin saber el estado real. seleccionar solo prendas impecables de algodón, lino y denim, lavarlas, vaporizarlas, fotografiarlas con buena luz en rack minimalista y venderlas en drops semanales y tiktok live. instagram, tiktok live y envíos contra entrega en toda guatemala movilidad y economía circular">
+      <div class="card-media">
+        <img src="assets/img/28.jpg" alt="RopaPaca Curada" loading="lazy">
+        <span class="pill-cat">Movilidad y Economía Circular</span>
+        <span class="pill-inv">Inicia con Q4,000</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 28 · RopaPaca Curada</span>
+          <span class="status-badge" data-status-badge="28">Disponible · Q250</span>
+        </div>
+        <h3>Curaduría, vaporizado y venta en vivo de prendas vintage seleccionadas</h3>
+        <p class="obs"><strong>Observación (O):</strong> El consumidor joven ama encontrar marcas y denim de calidad a buen precio, pero detesta pasar horas buscando entre montones desordenados de paca sin saber el estado real.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Seleccionar solo prendas impecables de algodón, lino y denim, lavarlas, vaporizarlas, fotografiarlas con buena luz en rack minimalista y venderlas en drops semanales y TikTok Live.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Instagram, TikTok Live y envíos contra entrega en toda Guatemala</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q4,000</strong><small>US$519</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q116,000</strong><small>US$15,065</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q61,480</strong><small>Margen 53%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 1537%</strong><small>Q145/prenda</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="28" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/28-ropapaca-curada-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-29" data-num="29" data-cluster="movilidad" data-inv="4300" data-search="bicitaller móvil mantenimiento preventivo y ajuste de bicicletas a domicilio el ciclismo recreativo creció fuerte en guatemala, pero llevar la bicicleta al taller requiere rack en el carro y esperar varios días sin poder rodar el fin de semana. ofrecer servicio mecánico preventivo a domicilio (lavado de transmisión, ajuste de cambios y frenos, lubricación y centrado básico) montando un caballete portátil en 60 minutos. ciclistas urbanos y recreativos en zonas 10, 14, 15, 16, muxbal y antigua movilidad y economía circular">
+      <div class="card-media">
+        <img src="assets/img/29.jpg" alt="BiciTaller Móvil" loading="lazy">
+        <span class="pill-cat">Movilidad y Economía Circular</span>
+        <span class="pill-inv">Inicia con Q4,300</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 29 · BiciTaller Móvil</span>
+          <span class="status-badge" data-status-badge="29">Disponible · Q250</span>
+        </div>
+        <h3>Mantenimiento preventivo y ajuste de bicicletas a domicilio</h3>
+        <p class="obs"><strong>Observación (O):</strong> El ciclismo recreativo creció fuerte en Guatemala, pero llevar la bicicleta al taller requiere rack en el carro y esperar varios días sin poder rodar el fin de semana.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Ofrecer servicio mecánico preventivo a domicilio (lavado de transmisión, ajuste de cambios y frenos, lubricación y centrado básico) montando un caballete portátil en 60 minutos.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Ciclistas urbanos y recreativos en Zonas 10, 14, 15, 16, Muxbal y Antigua</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q4,300</strong><small>US$558</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q94,000</strong><small>US$12,208</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q69,560</strong><small>Margen 74%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 1618%</strong><small>Q220/bici</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="29" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/29-bicitaller-movil-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="ficha-30" data-num="30" data-cluster="movilidad" data-inv="2200" data-search="mandadoconfiable gt mensajería de confianza para trámites, notarías y entregas urgentes bufetes, clínicas, contadores y personas ocupadas no confían documentos legales, llaves, recetas o cheques a aplicaciones anónimas donde cambia el repartidor en cada envío. ofrecer un servicio personalizado de mensajería de confianza con identidad verificada, constancia fotográfica firmada de recepción y manejo cuidadoso de sobres, compras de farmacia y trámites. ciudad de guatemala, mixco y zona corporativa (operando con moto propia o aliada) movilidad y economía circular">
+      <div class="card-media">
+        <img src="assets/img/30.jpg" alt="MandadoConfiable GT" loading="lazy">
+        <span class="pill-cat">Movilidad y Economía Circular</span>
+        <span class="pill-inv">Inicia con Q2,200</span>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="ficha-id">Ficha 30 · MandadoConfiable GT</span>
+          <span class="status-badge" data-status-badge="30">Disponible · Q250</span>
+        </div>
+        <h3>Mensajería de confianza para trámites, notarías y entregas urgentes</h3>
+        <p class="obs"><strong>Observación (O):</strong> Bufetes, clínicas, contadores y personas ocupadas no confían documentos legales, llaves, recetas o cheques a aplicaciones anónimas donde cambia el repartidor en cada envío.</p>
+        <p class="hyp"><strong>Hipótesis abductiva (H):</strong> Ofrecer un servicio personalizado de mensajería de confianza con identidad verificada, constancia fotográfica firmada de recepción y manejo cuidadoso de sobres, compras de farmacia y trámites.</p>
+        <p class="zone"><strong>Zona sugerida:</strong> Ciudad de Guatemala, Mixco y zona corporativa (operando con moto propia o aliada)</p>
+        <div class="metrics">
+          <div><span>Capital inicial</span><strong>Q2,200</strong><small>US$286</small></div>
+          <div><span>Ingreso Año 1</span><strong>Q98,000</strong><small>US$12,727</small></div>
+          <div><span>Utilidad Neta A1</span><strong>Q70,560</strong><small>Margen 72%</small></div>
+          <div><span>Equilibrio · ROI</span><strong>1 mes · 3207%</strong><small>Q55/trámite</small></div>
+        </div>
+        <div class="card-actions">
+          <button class="buy-plan-btn" data-buy="30" type="button">Comprar plan exclusivo · Q250 →</button>
+          <a class="web-link" href="webs/30-mandadoconfiable-gt-web.html">Vista previa web →</a>
+        </div>
+      </div>
+    </article>
+  </div>
+  <div class="empty hidden" id="emptyState">No se encontraron micronegocios con ese filtro.</div>
+</main>
+
+<footer>
+  Micronegocios Guatemala · 30 planes exclusivos (&lt; Q5,000 de arranque) · Pagos procesados con Stripe Checkout
+</footer>
+<div class="toast hidden" id="toast"></div>
+
+<script>
+(() => {
+  const si = document.getElementById('searchInput');
+  const cf = document.getElementById('clusterFilter');
+  const invf = document.getElementById('invFilter');
+  const cp = document.getElementById('countPill');
+  const es = document.getElementById('emptyState');
+  const toast = document.getElementById('toast');
+  const cards = Array.from(document.querySelectorAll('.card'));
+  let soldMap = {};
+  let toastTimer = null;
+
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.remove('hidden');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.add('hidden'), 5000);
+  }
+
+  function markSoldUI() {
+    let soldCount = 0;
+    cards.forEach(c => {
+      const num = c.dataset.num;
+      const isSold = !!soldMap[num];
+      const badge = c.querySelector('[data-status-badge]');
+      const btn = c.querySelector('.buy-plan-btn');
+      if (isSold) {
+        soldCount++;
+        c.classList.add('is-sold');
+        if (badge) { badge.textContent = 'VENDIDO'; badge.classList.add('sold'); }
+        if (btn) { btn.textContent = 'Plan vendido (no disponible)'; btn.disabled = true; btn.classList.add('sold-btn'); }
+      }
+    });
+    applyFilters(soldCount);
+  }
+
+  function applyFilters() {
+    const q = si.value.trim().toLowerCase();
+    const cl = cf.value;
+    const iv = invf.value;
+    let vis = 0;
+    cards.forEach(c => {
+      const inv = Number(c.dataset.inv);
+      const okQ = !q || c.dataset.search.includes(q);
+      const okC = cl === 'all' || c.dataset.cluster === cl;
+      const okI = iv === 'all'
+        || (iv === 'low' && inv < 2000)
+        || (iv === 'mid' && inv >= 2000 && inv <= 3500)
+        || (iv === 'high' && inv > 3500);
+      const show = okQ && okC && okI;
+      c.classList.toggle('hidden', !show);
+      if (show) vis++;
+    });
+    const avail = cards.filter(c => !c.classList.contains('hidden') && !soldMap[c.dataset.num]).length;
+    cp.textContent = `${vis} mostrados · ${avail} disp.`;
+    es.classList.toggle('hidden', vis > 0);
+  }
+
+  async function loadSoldStatuses() {
+    try {
+      const r = await fetch('/api/status', { cache: 'no-store' });
+      if (r.ok) {
+        const d = await r.json();
+        soldMap = d.sold || {};
+        markSoldUI();
+      }
+    } catch (e) {}
+  }
+
+  document.addEventListener('click', async (ev) => {
+    const btn = ev.target.closest('.buy-plan-btn');
+    if (!btn || btn.disabled) return;
+    const planId = btn.dataset.buy;
+    const origText = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = 'Conectando con Stripe...';
+    if (window.location.protocol === 'file:') {
+      btn.disabled = false;
+      btn.textContent = origText;
+      showToast('Abre el sitio desplegado en Vercel (https://...) o con "vercel dev" para usar Stripe.');
+      return;
+    }
+    try {
+      const r = await fetch('/api/create-checkout', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ planId })
+      });
+      const raw = await r.text();
+      let d = {};
+      try { d = JSON.parse(raw); } catch (_) {}
+      if (r.status === 409) {
+        soldMap[planId] = true;
+        markSoldUI();
+        showToast(d.error || 'Este plan ya fue vendido.');
+        return;
+      }
+      if (!r.ok || !d.url) {
+        btn.disabled = false;
+        btn.textContent = origText;
+        const msg = d.error || (r.status === 404
+          ? 'API no encontrada (404). Despliega la carpeta raíz del ZIP (con api/ y package.json), no solo public/.'
+          : `Error del servidor (${r.status}). Revisa Logs y STRIPE_SECRET_KEY en Vercel.`);
+        showToast(msg);
+        return;
+      }
+      window.location.href = d.url;
+    } catch (e) {
+      btn.disabled = false;
+      btn.textContent = origText;
+      showToast('Error de conexión con /api/create-checkout: ' + (e.message || 'verifica tu red o despliegue en Vercel.'));
+    }
+  });
+
+  si.addEventListener('input', applyFilters);
+  cf.addEventListener('change', applyFilters);
+  invf.addEventListener('change', applyFilters);
+  applyFilters();
+  loadSoldStatuses();
+})();
+</script>
+</body>
+</html>
