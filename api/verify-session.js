@@ -1,5 +1,4 @@
 import Stripe from 'stripe';
-import { getPlanState, setPlanState } from './_lib/store.js';
 import { catalog } from './_lib/catalog.js';
 
 export default async function handler(req, res) {
@@ -25,26 +24,6 @@ export default async function handler(req, res) {
 
     if (session.payment_status !== 'paid' || String(session.metadata?.planId) !== planId) {
       return res.status(402).json({ error: 'El pago aún no está confirmado para este plan.' });
-    }
-
-    const state = await getPlanState(planId);
-    if (state.downloaded || (state.status === 'sold' && state.sessionId && state.sessionId !== sessionId)) {
-      return res.status(200).json({
-        paid: true,
-        canDownload: false,
-        sold: true,
-        plan,
-        message: 'Este plan ya fue descargado y marcado permanentemente como vendido.'
-      });
-    }
-
-    if (state.status === 'available') {
-      await setPlanState(planId, {
-        status: 'paid_pending_download',
-        downloaded: false,
-        sessionId,
-        paidAt: new Date().toISOString()
-      });
     }
 
     res.setHeader('Cache-Control', 'no-store');

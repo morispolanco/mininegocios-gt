@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Descarga exclusiva de tu plan de negocios — Guatemala</title>
+<title>Descarga tu plan de micronegocio — Guatemala</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=JetBrains+Mono:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
 <style>
-  body { margin:0; padding:48px 20px; font-family:'Plus Jakarta Sans',sans-serif; background:#F8FAFC; color:#111827; line-height:1.6; }
-  .box { max-width:620px; margin:0 auto; background:#fff; border:1px solid #D1D5DB; border-radius:14px; padding:32px; box-shadow:0 12px 30px rgba(15,23,42,0.06); }
+  body { margin:0; padding:48px 20px; font-family:'Plus Jakarta Sans',sans-serif; background:#F6F4EE; color:#14211D; line-height:1.6; }
+  .box { max-width:620px; margin:0 auto; background:#fff; border:1px solid #E2DFD6; border-radius:14px; padding:32px; box-shadow:0 12px 30px rgba(20,33,29,0.06); }
   h1 { font-family:'Fraunces',serif; font-size:32px; line-height:1.15; margin:8px 0 12px; }
-  .tag { font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:700; color:#0F4C5C; background:#ECFDF5; padding:4px 10px; border-radius:999px; display:inline-block; }
-  .tag.sold { color:#991B1B; background:#FEE2E2; }
-  .warn { background:#FFFBEB; border:1px solid #FDE68A; color:#92400E; padding:14px; border-radius:10px; font-size:14px; margin:18px 0; }
-  .btn { display:inline-flex; align-items:center; justify-content:center; padding:13px 22px; border-radius:8px; font-weight:700; font-size:15px; text-decoration:none; border:1px solid #CBD5E1; color:#111827; background:#fff; cursor:pointer; font-family:inherit; }
-  .btn-primary { background:#0F4C5C; color:#fff; border-color:#0F4C5C; }
-  .btn-primary:hover { background:#0B3A47; }
+  .tag { font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:700; color:#0F766E; background:#ECFDF5; padding:4px 10px; border-radius:999px; display:inline-block; }
+  .tag.err { color:#991B1B; background:#FEE2E2; }
+  .info { background:#F0FDFA; border:1px solid #99F6E4; color:#115E59; padding:14px; border-radius:10px; font-size:14px; margin:18px 0; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; padding:13px 22px; border-radius:8px; font-weight:700; font-size:15px; text-decoration:none; border:1px solid #CBD5E1; color:#14211D; background:#fff; cursor:pointer; font-family:inherit; }
+  .btn-primary { background:#0F766E; color:#fff; border-color:#0F766E; }
+  .btn-primary:hover { background:#115E59; }
   .btn[disabled] { opacity:0.55; cursor:not-allowed; }
   .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:20px; }
 </style>
@@ -22,8 +22,8 @@
 <body>
   <main class="box" id="status-box">
     <span class="tag">VERIFICANDO PAGO CON STRIPE...</span>
-    <h1>Confirmando tu compra exclusiva</h1>
-    <p>Un momento mientras validamos tu pago de Q250.00.</p>
+    <h1>Confirmando tu compra</h1>
+    <p>Un momento mientras validamos tu pago de Q39.00.</p>
   </main>
 <script>
 (async function(){
@@ -33,7 +33,7 @@
   const planId = params.get('plan');
 
   if (!sessionId || !planId) {
-    box.innerHTML = '<span class="tag sold">ENLACE INCOMPLETO</span><h1>No se encontró la sesión de pago</h1><p>Regresa al catálogo para seleccionar una oportunidad disponible.</p><div class="actions"><a class="btn" href="/index.html">← Volver al catálogo</a></div>';
+    box.innerHTML = '<span class="tag err">ENLACE INCOMPLETO</span><h1>No se encontró la sesión de pago</h1><p>Regresa al catálogo para seleccionar el plan que deseas adquirir.</p><div class="actions"><a class="btn" href="/index.html">← Volver al catálogo</a></div>';
     return;
   }
 
@@ -41,39 +41,35 @@
     const r = await fetch(`/api/verify-session?session_id=${encodeURIComponent(sessionId)}&plan=${encodeURIComponent(planId)}`);
     const data = await r.json();
     if (!r.ok || !data.paid) {
-      box.innerHTML = `<span class="tag sold">PAGO NO VERIFICADO</span><h1>No pudimos confirmar tu pago</h1><p>${data.error || 'Verifica tu comprobante de Stripe e intenta nuevamente.'}</p><div class="actions"><a class="btn" href="/index.html">← Volver al catálogo</a></div>`;
-      return;
-    }
-
-    if (!data.canDownload || data.sold) {
-      box.innerHTML = `<span class="tag sold">VENDIDO · DESCARGA AGOTADA</span><h1>Plan #${String(data.plan.num).padStart(2,'0')} — ${data.plan.brand}</h1><p>Este plan exclusivo ya fue descargado y quedó marcado permanentemente como <strong>VENDIDO</strong>. Por política de exclusividad (1 de 1), ya no puede volver a descargarse.</p><div class="actions"><a class="btn" href="/index.html">← Volver al catálogo</a></div>`;
+      box.innerHTML = `<span class="tag err">PAGO NO VERIFICADO</span><h1>No pudimos confirmar tu pago</h1><p>${data.error || 'Verifica tu comprobante de Stripe e intenta nuevamente.'}</p><div class="actions"><a class="btn" href="/index.html">← Volver al catálogo</a></div>`;
       return;
     }
 
     box.innerHTML = `
-      <span class="tag">PAGO CONFIRMADO · Q250.00</span>
-      <h1>Tu plan exclusivo está listo</h1>
+      <span class="tag">PAGO CONFIRMADO · Q39.00</span>
+      <h1>Tu plan de micronegocio está listo</h1>
       <p><strong>Ficha #${String(data.plan.num).padStart(2,'0')} — ${data.plan.brand}:</strong> ${data.plan.name}</p>
-      <div class="warn"><strong>Descarga única (1 de 1):</strong> al presionar el botón de descarga, el archivo se guardará en tu dispositivo y este plan quedará marcado permanentemente como <strong>VENDIDO</strong> en el catálogo, deshabilitando futuras descargas.</div>
+      <div class="info"><strong>Archivo listo para usar sin conexión:</strong> presiona el botón para descargar tu plan completo en formato HTML con presupuesto, flujo proyectado y hoja de ruta de 30 días.</div>
       <div class="actions">
-        <button type="button" id="dl-btn" class="btn btn-primary">Descargar mi plan exclusivo (.html)</button>
+        <button type="button" id="dl-btn" class="btn btn-primary">Descargar mi plan (.html)</button>
         <a class="btn" href="/index.html">← Volver al catálogo</a>
       </div>
-      <p id="dl-msg" style="margin-top:14px;font-size:14px;color:#0F4C5C;font-weight:600;"></p>
+      <p id="dl-msg" style="margin-top:14px;font-size:14px;color:#0F766E;font-weight:600;"></p>
     `;
 
     const dlBtn = document.getElementById('dl-btn');
     const dlMsg = document.getElementById('dl-msg');
     dlBtn.addEventListener('click', async () => {
       dlBtn.disabled = true;
-      dlBtn.textContent = 'Descargando y marcando como vendido...';
+      dlBtn.textContent = 'Descargando plan...';
       try {
         const dr = await fetch(`/api/download-plan?session_id=${encodeURIComponent(sessionId)}&plan=${encodeURIComponent(planId)}`);
         if (!dr.ok) {
           const err = await dr.json().catch(() => ({}));
           dlMsg.style.color = '#991B1B';
-          dlMsg.textContent = err.error || 'Este plan ya no está disponible para descarga.';
-          dlBtn.textContent = 'Vendido · Descarga deshabilitada';
+          dlMsg.textContent = err.error || 'No se pudo descargar el plan. Intenta de nuevo.';
+          dlBtn.disabled = false;
+          dlBtn.textContent = 'Reintentar descarga';
           return;
         }
         const blob = await dr.blob();
@@ -85,8 +81,10 @@
         a.click();
         document.body.removeChild(a);
         setTimeout(() => URL.revokeObjectURL(url), 1500);
-        dlBtn.textContent = 'Vendido · Plan descargado';
-        dlMsg.textContent = 'Descarga completada. Este plan quedó marcado permanentemente como VENDIDO en el catálogo.';
+        dlBtn.disabled = false;
+        dlBtn.textContent = 'Volver a descargar (.html)';
+        dlMsg.style.color = '#0F766E';
+        dlMsg.textContent = 'Descarga completada. Ya puedes abrir el archivo en tu computadora o teléfono.';
       } catch (e) {
         dlBtn.disabled = false;
         dlBtn.textContent = 'Reintentar descarga';
@@ -95,7 +93,7 @@
       }
     });
   } catch (e) {
-    box.innerHTML = '<span class="tag sold">ERROR DE CONEXIÓN</span><h1>No se pudo conectar con el servidor</h1><p>Verifica tu conexión o vuelve al catálogo.</p><div class="actions"><a class="btn" href="/index.html">← Volver al catálogo</a></div>';
+    box.innerHTML = '<span class="tag err">ERROR DE CONEXIÓN</span><h1>No se pudo conectar con el servidor</h1><p>Verifica tu conexión o vuelve al catálogo.</p><div class="actions"><a class="btn" href="/index.html">← Volver al catálogo</a></div>';
   }
 })();
 </script>

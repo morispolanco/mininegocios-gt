@@ -5,7 +5,7 @@ export const catalog = {
     "brand": "LimpiaTinaco GT",
     "name": "Lavado y desinfección certificada de cisternas y tinacos",
     "filename": "01-limpiatinaco-gt-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "2": {
     "num": 2,
@@ -13,7 +13,7 @@ export const catalog = {
     "brand": "SellaTecho Express",
     "name": "Impermeabilización preventiva de terrazas y goteras",
     "filename": "02-sellatecho-express-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "3": {
     "num": 3,
@@ -21,7 +21,7 @@ export const catalog = {
     "brand": "BrilloSofá Domicilio",
     "name": "Lavado profundo de salas, colchones y alfombras a domicilio",
     "filename": "03-brillosofa-domicilio-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "4": {
     "num": 4,
@@ -29,7 +29,7 @@ export const catalog = {
     "brand": "CeroPlaga Eco",
     "name": "Control ecológico de plagas para apartamentos y casas con mascotas",
     "filename": "04-ceroplaga-eco-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "5": {
     "num": 5,
@@ -37,7 +37,7 @@ export const catalog = {
     "brand": "JardínBalcón GT",
     "name": "Diseño y mantenimiento mensual de macetohuertos y balcones urbanos",
     "filename": "05-jardinbalcon-gt-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "6": {
     "num": 6,
@@ -45,7 +45,7 @@ export const catalog = {
     "brand": "LoncheraPro GT",
     "name": "Almuerzos balanceados por suscripción semanal para oficinistas",
     "filename": "06-loncherapro-gt-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "7": {
     "num": 7,
@@ -53,7 +53,7 @@ export const catalog = {
     "brand": "CaféOficina Bolsa",
     "name": "Suscripción quincenal de café de altura recién molido para despachos",
     "filename": "07-cafeoficina-bolsa-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "8": {
     "num": 8,
@@ -61,7 +61,7 @@ export const catalog = {
     "brand": "SnackChapín Fit",
     "name": "Fruta tropical deshidratada y mix de semillas sin azúcar añadida",
     "filename": "08-snackchapin-fit-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "9": {
     "num": 9,
@@ -69,7 +69,7 @@ export const catalog = {
     "brand": "SalsaAbuela Gourmet",
     "name": "Salsas artesanales de cobanero, chiltepe y chirmol ahumado",
     "filename": "09-salsaabuela-gourmet-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "10": {
     "num": 10,
@@ -77,7 +77,7 @@ export const catalog = {
     "brand": "DesayunoSorpresa GT",
     "name": "Bandejas personalizadas de desayunos corporativos y fechas especiales",
     "filename": "10-desayunosorpresa-gt-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "11": {
     "num": 11,
@@ -85,7 +85,7 @@ export const catalog = {
     "brand": "PaseoSeguro GT",
     "name": "Paseos con rastreo GPS y cuidado diurno de perros en condominios",
     "filename": "11-paseoseguro-gt-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "12": {
     "num": 12,
@@ -93,7 +93,7 @@ export const catalog = {
     "brand": "BañoPeludo Móvil",
     "name": "Baño higiénico, corte de uñas y deslanado de mascotas a domicilio",
     "filename": "12-banopeludo-movil-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "13": {
     "num": 13,
@@ -101,7 +101,7 @@ export const catalog = {
     "brand": "BarbaCasa GT",
     "name": "Barbería ejecutiva y recorte de barba a domicilio",
     "filename": "13-barbacasa-gt-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "14": {
     "num": 14,
@@ -109,7 +109,7 @@ export const catalog = {
     "brand": "UñasExpress Domicilio",
     "name": "Manicura semipermanente y cuidado de uñas a domicilio",
     "filename": "14-unasexpress-domicilio-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "15": {
     "num": 15,
@@ -117,7 +117,7 @@ export const catalog = {
     "brand": "CuidaMayor Compañía",
     "name": "Acompañamiento confiable por horas para adultos mayores",
     "filename": "15-cuidamayor-compania-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "16": {
     "num": 16,
@@ -125,7 +125,7 @@ export const catalog = {
     "brand": "MenúWhatsApp GT",
     "name": "Catálogos digitales y pedidos automatizados por WhatsApp para comercios",
     "filename": "16-menuwhatsapp-gt-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "17": {
     "num": 17,
@@ -133,7 +133,7 @@ export const catalog = {
     "brand": "MapsVisible GT",
     "name": "Optimización de Google Maps y reseñas para clínicas y negocios locales",
     "filename": "17-mapsvisible-gt-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "18": {
     "num": 18,
@@ -141,7 +141,7 @@ export const catalog = {
     "brand": "ReelExpress PYME",
     "name": "Paquetes mensuales de 8 reels grabados con smartphone para comercios",
     "filename": "18-reelexpress-pyme-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "19": {
     "num": 19,
@@ -149,7 +149,7 @@ export const catalog = {
     "brand": "OrdenSAT Micro",
     "name": "Organización administrativa y control FEL para profesionales independientes",
     "filename": "19-ordensat-micro-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "20": {
     "num": 20,
@@ -157,7 +157,7 @@ export const catalog = {
     "brand": "CVImpacto GT",
     "name": "Currículums optimizados ATS, perfil LinkedIn y simulación de entrevistas",
     "filename": "20-cvimpacto-gt-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "21": {
     "num": 21,
@@ -165,7 +165,7 @@ export const catalog = {
     "brand": "MateFácil Tutor",
     "name": "Refuerzo escolar de matemáticas y física en microgrupos",
     "filename": "21-matefacil-tutor-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "22": {
     "num": 22,
@@ -173,7 +173,7 @@ export const catalog = {
     "brand": "InglésCallCenter Prep",
     "name": "Bootcamp de 4 semanas para aprobar entrevistas de call center bilingüe",
     "filename": "22-inglescallcenter-prep-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "23": {
     "num": 23,
@@ -181,7 +181,7 @@ export const catalog = {
     "brand": "FotoProducto Móvil",
     "name": "Fotografía de catálogo con estudio portátil para emprendedores",
     "filename": "23-fotoproducto-movil-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "24": {
     "num": 24,
@@ -189,7 +189,7 @@ export const catalog = {
     "brand": "PicnicAntigua & GT",
     "name": "Alquiler y montaje de picnics estéticos para propuestas y cumpleaños",
     "filename": "24-picnicantigua-gt-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "25": {
     "num": 25,
@@ -197,7 +197,7 @@ export const catalog = {
     "brand": "TallerKids Sábado",
     "name": "Club sabatino de ajedrez, arte y robótica básica en condominios",
     "filename": "25-tallerkids-sabado-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "26": {
     "num": 26,
@@ -205,7 +205,7 @@ export const catalog = {
     "brand": "LavaAuto SinAgua",
     "name": "Lavado ecológico en seco de vehículos en parqueos de oficinas y condominios",
     "filename": "26-lavaauto-sinagua-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "27": {
     "num": 27,
@@ -213,7 +213,7 @@ export const catalog = {
     "brand": "FaroCristal GT",
     "name": "Restauración profesional de faros opacos de vehículos a domicilio",
     "filename": "27-farocristal-gt-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "28": {
     "num": 28,
@@ -221,7 +221,7 @@ export const catalog = {
     "brand": "RopaPaca Curada",
     "name": "Curaduría, vaporizado y venta en vivo de prendas vintage seleccionadas",
     "filename": "28-ropapaca-curada-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "29": {
     "num": 29,
@@ -229,7 +229,7 @@ export const catalog = {
     "brand": "BiciTaller Móvil",
     "name": "Mantenimiento preventivo y ajuste de bicicletas a domicilio",
     "filename": "29-bicitaller-movil-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   },
   "30": {
     "num": 30,
@@ -237,6 +237,6 @@ export const catalog = {
     "brand": "MandadoConfiable GT",
     "name": "Mensajería de confianza para trámites, notarías y entregas urgentes",
     "filename": "30-mandadoconfiable-gt-plan.html",
-    "priceGtq": 250
+    "priceGtq": 39
   }
 };

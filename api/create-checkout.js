@@ -1,5 +1,4 @@
 import Stripe from 'stripe';
-import { getPlanState } from './_lib/store.js';
 import { catalog } from './_lib/catalog.js';
 
 function normalizeOrigin(raw, req) {
@@ -33,15 +32,10 @@ export default async function handler(req, res) {
       return res.status(404).json({ error: 'Plan no encontrado.' });
     }
 
-    const state = await getPlanState(planId);
-    if (state.status === 'sold' || state.downloaded) {
-      return res.status(409).json({ error: 'Este plan exclusivo ya fue vendido y no está disponible.' });
-    }
-
     const stripe = new Stripe(secretKey);
     const origin = normalizeOrigin(process.env.SITE_URL, req);
     const currency = (process.env.STRIPE_CURRENCY || 'gtq').trim().toLowerCase();
-    const unitAmount = Number(process.env.STRIPE_PRICE_CENTS || 25000);
+    const unitAmount = Number(process.env.STRIPE_PRICE_CENTS || 3900);
 
     const session = await stripe.checkout.sessions.create({
       mode: 'payment',
@@ -52,8 +46,8 @@ export default async function handler(req, res) {
             currency,
             unit_amount: unitAmount,
             product_data: {
-              name: `Plan de Micronegocio Exclusivo #${String(plan.num).padStart(2, '0')} — ${plan.brand}`,
-              description: `${plan.name}. Venta única (1 de 1) con descarga exclusiva.`
+              name: `Plan de Micronegocio #${String(plan.num).padStart(2, '0')} — ${plan.brand}`,
+              description: `${plan.name}. Plan de negocio completo descargable en HTML.`
             }
           },
           quantity: 1
